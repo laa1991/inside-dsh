@@ -35,8 +35,11 @@ dsh 由内向外分三块：
 | 想理解 dsh 最核心的设计 | 先读 `01-session-log`（地基），再读 `02-subagent`（两个单调性） |
 | 想写插件 / 改工具 | session → tools → capability seams |
 | 想搞懂「为什么这么设计」 | 每篇末尾的「咽喉」和「不变量」标注 |
+| 想读透某个模块的源码 | 读完对应地图，再读它的 deep-dive（逐文件机制） |
 
 ## 目录
+
+### 地图 —— 概览（先读）
 
 - [01 · session log —— 事件溯源地基](01-session-log.md)
 - [02 · subagent —— 递归委托与两个单调性](02-subagent.md)
@@ -45,3 +48,19 @@ dsh 由内向外分三块：
 - [05 · capability providers —— 落地层能力栈](05-capability-providers.md)
 - [06 · 对外面 —— api / acp / sdk](06-external-surfaces.md)
 - [07 · typert —— 编译期与运行时的同一事实](07-typert.md)
+
+### 深潜 —— 逐文件机制（读完对应地图再读）
+
+| 深潜 | 展开自 |
+|---|---|
+| [session-log 深潜](session-log-deep-dive.md) | 01 · 逐函数展开事件溯源 |
+| [persistence-backend 深潜](persistence-backend-deep-dive.md) | 01 · 姊妹篇，session log 怎么落盘 |
+| [subagent 深潜](subagent-deep-dive.md) | 02 · 递归委托机制 |
+| [tools 深潜](tools-deep-dive.md) | 03 · guarded pipeline 逐段 |
+| [compaction 深潜](compaction-deep-dive.md) | 04 · 两级压缩漏斗 |
+| [capability-providers 深潜](capability-providers-deep-dive.md) | 05 · 四个执行 seam 落地 |
+| [external-surfaces 深潜](external-surfaces-deep-dive.md) | 06 · api/acp/sdk 逐函数 |
+| [typert 深潜](typert-deep-dive.md) | 07 · TypeGraph 逐层 |
+| [system-prompt 深潜](system-prompt-deep-dive.md) | spine · 模型世界观怎么组装 |
+| [agent-loop 深潜](agent-loop-deep-dive.md) | spine · 每次 AI 调用怎么转 |
+| [llm 深潜](llm-deep-dive.md) | spine · 最后一道闸 |
